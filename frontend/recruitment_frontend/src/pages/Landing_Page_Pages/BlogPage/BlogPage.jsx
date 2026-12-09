@@ -34,7 +34,7 @@ function BlogPage() {
             <div className="blog-card" key={index}>
               <h2>{post.title}</h2>
               <p>{post.excerpt}</p>
-              <a href="#">Read more →</a>
+              <a href="#">Read more â†’</a>
             </div>
           ))}
         </div>

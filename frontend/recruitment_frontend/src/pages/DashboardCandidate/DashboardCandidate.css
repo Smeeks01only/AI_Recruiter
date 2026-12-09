@@ -20,7 +20,7 @@
 
 /* Header styles */
 .header {
-  background-color: white;
+  background-color: var(--white-color);
   padding: 1rem 2rem;
   display: flex;
   justify-content: space-between;
@@ -289,7 +289,7 @@
 .stat-card {
   display: flex;
   align-items: center;
-  background: #ffffff;
+  background: var(--white-color);
   border-radius: 12px;
   padding: 1.5rem;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
@@ -376,7 +376,7 @@
 }
 
 .action-card {
-  background-color: white;
+  background-color: var(--white-color);
   border-radius: 16px;
   padding: 1.5rem;
   box-shadow: var(--card-shadow);

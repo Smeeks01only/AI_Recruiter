@@ -59,7 +59,16 @@
   flex: 1;
   padding: 2rem;
   overflow-y: auto;
-  background-color: #f8faff;
+  background-color: var(--bg-main);
+}
+
+.dark .hr-sidebar {
+  background-color: var(--surface-raised);
+}
+
+.dark .sidebar-link.active {
+  background-color: var(--primary-light);
+  color: var(--primary-color);
 }
 
 /* Adjust layout on small screens if necessary */

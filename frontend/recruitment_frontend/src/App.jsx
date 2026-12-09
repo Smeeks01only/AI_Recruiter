@@ -1,5 +1,6 @@
 import React from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { ThemeProvider } from "./context/ThemeContext";
 import Login from "./pages/Login/Login";
 import Register from "./pages/Register/Register";
 import LandingPage from "./pages/LandingPage/LandingPage";
@@ -29,9 +30,10 @@ import TestimonialsPage from "./pages/Landing_Page_Pages/TestimonialsPage/Testim
 
 function App() {
   return (
-    <Router>
-      <Routes>
-        <Route path="/" element={<LandingPage />} />
+    <ThemeProvider>
+      <Router>
+        <Routes>
+          <Route path="/" element={<LandingPage />} />
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
         <Route path="/admin/dashboard" element={<AdminOverview />} />
@@ -40,7 +42,7 @@ function App() {
         <Route path="/admin/security" element={<AdminSecurity />} />
         <Route path="/admin/settings" element={<AdminSettings />} />
         <Route path="/hr/dashboard" element={<HROverview />} />
-        {/* … existing routes … */}
+        {/* â€¦ existing routes â€¦ */}
         <Route path="/candidate/dashboard" element={<DashboardCandidate />} />
         {/* Placeholder routes for the pages to be built next */}
         <Route path="/candidate/profile" element={<CandidateProfile />} />
@@ -70,6 +72,7 @@ function App() {
         />
       </Routes>
     </Router>
+    </ThemeProvider>
   );
 }
 

@@ -54,6 +54,7 @@ INSTALLED_APPS = [
     'users',
     'reports',
     'django.contrib.postgres',
+    'corsheaders',
 ]
 
 MIDDLEWARE = [
@@ -172,7 +173,7 @@ CORS_ALLOW_ALL_ORIGINS = os.environ.get('CORS_ALLOW_ALL_ORIGINS', 'True') == 'Tr
 # Adding Vercel URLs to the default if not provided via Environment Variables
 CORS_ALLOWED_ORIGINS = os.environ.get(
     'CORS_ALLOWED_ORIGINS', 
-    'http://localhost:5173,http://127.0.0.1:5173,https://ai-recruiter-two.vercel.app'
+    'http://localhost:5173,http://127.0.0.1:5173,http://localhost:5174,http://127.0.0.1:5174,https://ai-recruiter-two.vercel.app'
 ).split(',')
 
 # Email Configuration (Production SMTP)

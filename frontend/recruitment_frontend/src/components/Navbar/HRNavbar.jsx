@@ -6,6 +6,7 @@ import KeyboardArrowDownIcon from "@mui/icons-material/KeyboardArrowDown";
 import logoUrl from "../../assets/logo.svg";
 import { Link, NavLink, useNavigate } from "react-router-dom";
 import LogoutButton from "../Logout/LogoutButton";
+import ThemeToggle from "../Common/ThemeToggle";
 import "./HRNavbar.css";
 
 const HRNavbar = () => {
@@ -25,7 +26,7 @@ const HRNavbar = () => {
         className="logo"
         style={{ textDecoration: "none" }}
       >
-        <img src={logoUrl} alt="AI Recruit Logo" style={{ width: "1.75rem", height: "1.75rem", marginRight: "0.5rem" }} />
+        <img src={logoUrl} alt="AI Recruit Logo" className="logo-mark" />
         <span>AI Recruit</span>
       </Link>
 
@@ -46,8 +47,9 @@ const HRNavbar = () => {
           <span className="notification-badge">3</span>
         </div>
         <div className="hr-navbar-nav">
+          <ThemeToggle />
           <NavLink to="/hr/profile" className="hr-nav-link">
-            <AccountCircleIcon style={{ color: "#4a5568" }} />
+            <AccountCircleIcon />
             <span>Profile</span>
             <KeyboardArrowDownIcon fontSize="small" />
           </NavLink>

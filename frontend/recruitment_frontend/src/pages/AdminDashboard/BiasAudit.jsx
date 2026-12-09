@@ -63,7 +63,7 @@ const BiasAudit = () => {
       {biasResult && (
         <div className="ai-audit-results">
           <h3 className={biasResult.bias_detected ? "text-error" : "text-success"}>
-            {biasResult.bias_detected ? "⚠️ Bias Detected" : "✅ No Bias Detected"}
+            {biasResult.bias_detected ? "âš ï¸ Bias Detected" : "âœ… No Bias Detected"}
           </h3>
           <p>
             {biasResult.details}

@@ -46,7 +46,7 @@
   
   /* Profile Header Card */
   .profile-header-card {
-    background-color: #ffffff;
+    background-color: var(--white-color);
     border-radius: var(--border-radius);
     padding: 2rem;
     margin-bottom: 1.5rem;
@@ -102,7 +102,7 @@
   
   /* Info Cards */
   .info-card {
-    background-color: #ffffff;
+    background-color: var(--white-color);
     border-radius: var(--border-radius);
     padding: 2rem;
     margin-bottom: 1.5rem;
@@ -139,7 +139,7 @@
   .edit-btn {
     padding: 0.5rem 1rem;
     background-color: transparent;
-    border: 1px solid #e2e8f0;
+    border: var(--border-color);
     border-radius: 8px;
     cursor: pointer;
     display: flex;
@@ -236,7 +236,7 @@
     border-color: var(--primary-color);
     box-shadow: 0 0 0 3px rgba(74, 107, 255, 0.1);
     outline: none;
-    background-color: #ffffff;
+    background-color: var(--white-color);
   }
   
   .bio-actions {
@@ -270,7 +270,7 @@
     padding: 0.75rem 1.5rem;
     background-color: transparent;
     color: var(--medium-text);
-    border: 1px solid #e2e8f0;
+    border: var(--border-color);
     border-radius: 8px;
     cursor: pointer;
     font-size: 0.95rem;

@@ -19,12 +19,12 @@ const DashboardCandidate = () => {
   const [stats, setStats] = useState(null);
   const [loading, setLoading] = useState(true);
 
-  // ✅ API Service defined inside this file
+  // âœ… API Service defined inside this file
   const fetchCandidateStats = async () => {
     const token = localStorage.getItem("accessToken");
 
     if (!token) {
-      console.error("⚠️ No access token found in localStorage.");
+      console.error("âš ï¸ No access token found in localStorage.");
       return null;
     }
 
@@ -49,7 +49,7 @@ const DashboardCandidate = () => {
   };
   
 
-  // ✅ Fetch stats on mount
+  // âœ… Fetch stats on mount
   useEffect(() => {
     fetchCandidateStats().then((data) => {
       if (data) {
@@ -87,9 +87,9 @@ const DashboardCandidate = () => {
       <div className="dashboard-content">
         <div className="welcome-banner">
           <div className="welcome-text-content">
-            <div className="welcome-pill">✨ Welcome to AI Recruit</div>
+            <div className="welcome-pill">âœ¨ Welcome to AI Recruit</div>
             <h1 className="welcome-title">
-              Hello {stats?.candidate_name || "Candidate"} <span className="wave-emoji">👋</span>
+              Hello {stats?.candidate_name || "Candidate"} <span className="wave-emoji">ðŸ‘‹</span>
             </h1>
             <p className="welcome-subtitle">
               Pick up where you left off on your job search journey.
@@ -105,7 +105,7 @@ const DashboardCandidate = () => {
           </div>
         </div>
 
-        {/* ✅ Stats Grid */}
+        {/* âœ… Stats Grid */}
         <div className="stats-grid">
           {loading ? (
             <p>Loading stats...</p>
@@ -177,7 +177,7 @@ const DashboardCandidate = () => {
             </div>
             <h3 className="action-title">Track Applications</h3>
             <p className="action-description">
-              Monitor the status of jobs you’ve applied to.
+              Monitor the status of jobs youâ€™ve applied to.
             </p>
           </div>
         </div>

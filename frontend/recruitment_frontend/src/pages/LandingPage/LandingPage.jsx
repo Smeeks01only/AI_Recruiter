@@ -2,6 +2,7 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import logoUrl from "../../assets/logo.svg";
+import ThemeToggle from "../../components/Common/ThemeToggle";
 import "./LandingPage.css";
 
 function LandingPage() {
@@ -35,6 +36,7 @@ function LandingPage() {
 
             {/* CTA Buttons */}
             <div className="nav-cta-group">
+              <ThemeToggle />
               <Link to="/login" className="login-btn-modern">Log in</Link>
               <Link to="/register" className="start-free-btn">Start for free</Link>
             </div>
@@ -58,6 +60,9 @@ function LandingPage() {
             <a href="#pricing" onClick={() => setIsMobileMenuOpen(false)}>Pricing</a>
             <a href="#resources" onClick={() => setIsMobileMenuOpen(false)}>Resources</a>
             <div className="mobile-cta-group">
+              <div style={{ display: 'flex', justifyContent: 'center', marginBottom: '0.5rem' }}>
+                <ThemeToggle />
+              </div>
               <Link to="/login" className="login-btn-modern mobile-link" onClick={() => setIsMobileMenuOpen(false)}>Log in</Link>
               <Link to="/register" className="start-free-btn mobile-link" onClick={() => setIsMobileMenuOpen(false)}>Start for free</Link>
             </div>

@@ -166,8 +166,8 @@
   top: 50px;
   right: -10px;
   width: 320px;
-  background-color: #ffffff;
-  border: 1px solid #e2e8f0;
+  background-color: var(--white-color);
+  border: var(--border-color);
   border-radius: 12px;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
   z-index: 1000;
@@ -179,12 +179,12 @@
 .dropdown-header {
   padding: 1rem;
   border-bottom: 1px solid #e2e8f0;
-  background-color: #f8fafc;
+  background-color: var(--bg-main);
 }
 
 .dropdown-header h4 {
   margin: 0;
-  color: #1e293b;
+  color: var(--dark-text);
   font-size: 1rem;
   font-weight: 600;
 }
@@ -206,7 +206,7 @@
 }
 
 .notification-item:hover {
-  background-color: #f8fafc;
+  background-color: var(--bg-main);
 }
 
 .notification-item.unread {
@@ -233,7 +233,7 @@
 .no-notifications {
   padding: 2rem 1rem;
   text-align: center;
-  color: #64748b;
+  color: var(--light-text);
   font-size: 0.9rem;
   margin: 0;
 }

@@ -46,7 +46,7 @@
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  color: #64748b;
+  color: var(--light-text);
   font-weight: 500;
   font-size: 0.875rem;
   background: transparent;
@@ -57,7 +57,7 @@
 }
 
 .back-btn-modern:hover {
-  color: #1e293b;
+  color: var(--dark-text);
 }
 
 .back-btn-modern svg {
@@ -71,7 +71,7 @@
 .jobs-page-title {
   font-size: 1.875rem;
   font-weight: 800;
-  color: #0f172a;
+  color: var(--dark-text);
   letter-spacing: -0.025em;
   text-align: center;
   flex: 1;
@@ -121,7 +121,7 @@
 }
 
 .job-card-modern {
-  background-color: #ffffff;
+  background-color: var(--white-color);
   border-radius: 1rem;
   padding: 1.5rem;
   box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
@@ -162,7 +162,7 @@
 .job-card-header-modern h2 {
   font-size: 1.125rem;
   font-weight: 700;
-  color: #0f172a;
+  color: var(--dark-text);
   margin: 0;
   text-transform: uppercase;
 }
@@ -172,7 +172,7 @@
 }
 
 .job-desc-modern {
-  color: #64748b;
+  color: var(--light-text);
   font-size: 0.875rem;
   margin-bottom: 1.5rem;
   line-height: 1.625;
@@ -269,7 +269,7 @@ body.modal-open {
 
 /* Modal container */
 .modal {
-  background-color: #ffffff;
+  background-color: var(--white-color);
   border-radius: 24px;
   width: 90%;
   max-width: 700px;
@@ -289,13 +289,13 @@ body.modal-open {
   align-items: center;
   padding: 1.5rem 2.5rem;
   border-bottom: 1px solid #f1f5f9;
-  background: linear-gradient(to right, #ffffff, #f8fafc);
+  background: linear-gradient(to right, #ffffff, var(--bg-main));
 }
 
 .modal-title {
   font-size: 1.4rem;
   font-weight: 800;
-  color: #0f172a;
+  color: var(--dark-text);
   margin: 0;
   letter-spacing: -0.5px;
 }
@@ -304,7 +304,7 @@ body.modal-open {
   background: #f1f5f9;
   border: none;
   font-size: 1.5rem;
-  color: #64748b;
+  color: var(--light-text);
   cursor: pointer;
   transition: all 0.2s ease;
   width: 36px;
@@ -326,14 +326,14 @@ body.modal-open {
   padding: 2.5rem;
   overflow-y: auto;
   flex: 1;
-  background-color: #ffffff;
+  background-color: var(--white-color);
 }
 
 /* Modal footer */
 .modal-footer {
   padding: 1.5rem 2rem;
   border-top: 1px solid #e5e7eb;
-  background-color: #f8fafc;
+  background-color: var(--bg-main);
   display: flex;
   justify-content: flex-end;
   gap: 1rem;
@@ -626,7 +626,7 @@ body.modal-open {
 
 .btn-modal-cancel {
   background-color: #f1f5f9;
-  color: #475569;
+  color: var(--medium-text);
   border: none;
   padding: 0.65rem 1.25rem;
   border-radius: 8px;
@@ -670,7 +670,7 @@ body.modal-open {
   grid-template-columns: 1fr 1fr;
   gap: 2rem;
   margin-bottom: 2.5rem;
-  background: #f8fafc;
+  background: var(--bg-main);
   padding: 1.5rem;
   border-radius: 16px;
   border: 1px solid #f1f5f9;
@@ -698,14 +698,14 @@ body.modal-open {
 }
 
 .detail-value {
-  color: #1e293b;
+  color: var(--dark-text);
   font-size: 1rem;
   line-height: 1.6;
   font-weight: 500;
 }
 
 .text-muted {
-  color: #475569;
+  color: var(--medium-text);
   font-weight: 400;
 }
 
@@ -723,7 +723,7 @@ body.modal-open {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #f8fafc;
+  background-color: var(--bg-main);
   transition: all 0.2s;
 }
 
@@ -795,25 +795,25 @@ body.modal-open {
 }
 
 .skill-pill {
-  background-color: #ffffff;
+  background-color: var(--white-color);
   color: #2563eb;
   padding: 0.4rem 1rem;
   border-radius: 999px;
   font-size: 0.85rem;
   font-weight: 600;
   box-shadow: 0 2px 4px rgba(0,0,0,0.02);
-  border: 1px solid #e2e8f0;
+  border: var(--border-color);
 }
 
 .title-pill {
-  background-color: #ffffff;
+  background-color: var(--white-color);
   color: #8b5cf6;
   padding: 0.4rem 1rem;
   border-radius: 999px;
   font-size: 0.85rem;
   font-weight: 600;
   box-shadow: 0 2px 4px rgba(0,0,0,0.02);
-  border: 1px solid #e2e8f0;
+  border: var(--border-color);
 }
 
 /* Premium Form Styling */
@@ -824,7 +824,7 @@ body.modal-open {
 .form-title {
   font-size: 1.1rem;
   font-weight: 700;
-  color: #0f172a;
+  color: var(--dark-text);
   margin-bottom: 1.5rem;
 }
 
@@ -842,7 +842,7 @@ body.modal-open {
   align-items: center;
   justify-content: center;
   padding: 2.5rem 2rem;
-  background-color: #f8fafc;
+  background-color: var(--bg-main);
   border: 2px dashed #cbd5e1;
   border-radius: 16px;
   cursor: pointer;
@@ -857,7 +857,7 @@ body.modal-open {
 .upload-icon-circle {
   width: 60px;
   height: 60px;
-  background-color: #ffffff;
+  background-color: var(--white-color);
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -879,18 +879,18 @@ body.modal-open {
 .upload-main-text {
   font-size: 1.05rem;
   font-weight: 600;
-  color: #1e293b;
+  color: var(--dark-text);
   margin-bottom: 0.4rem;
 }
 
 .upload-sub-text {
   font-size: 0.9rem;
-  color: #64748b;
+  color: var(--light-text);
 }
 
 /* Premium Checkbox */
 .premium-consent {
-  background: #f8fafc;
+  background: var(--bg-main);
   padding: 1.2rem 1.5rem;
   border-radius: 12px;
   border: 1px solid #f1f5f9;
@@ -915,7 +915,7 @@ body.modal-open {
 .custom-checkmark {
   height: 22px;
   width: 22px;
-  background-color: #ffffff;
+  background-color: var(--white-color);
   border: 2px solid #cbd5e1;
   border-radius: 6px;
   transition: all 0.2s ease;
@@ -947,7 +947,7 @@ body.modal-open {
 
 .consent-text {
   font-size: 0.9rem;
-  color: #475569;
+  color: var(--medium-text);
   font-weight: 500;
   line-height: 1.4;
 }
@@ -955,7 +955,7 @@ body.modal-open {
 /* Premium Footer & Buttons */
 .premium-footer {
   padding: 1.5rem 2.5rem;
-  background: #ffffff;
+  background: var(--white-color);
   border-top: 1px solid #f1f5f9;
   display: flex;
   justify-content: flex-end;
@@ -963,10 +963,10 @@ body.modal-open {
 }
 
 .btn-cancel {
-  background-color: #ffffff;
-  color: #64748b;
+  background-color: var(--white-color);
+  color: var(--light-text);
   padding: 0.8rem 1.8rem;
-  border: 1px solid #e2e8f0;
+  border: var(--border-color);
   border-radius: 999px;
   font-weight: 600;
   font-size: 0.95rem;
@@ -975,8 +975,8 @@ body.modal-open {
 }
 
 .btn-cancel:hover {
-  background-color: #f8fafc;
-  color: #0f172a;
+  background-color: var(--bg-main);
+  color: var(--dark-text);
 }
 
 .btn-submit {

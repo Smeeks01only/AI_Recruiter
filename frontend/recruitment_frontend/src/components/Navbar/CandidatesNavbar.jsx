@@ -10,6 +10,7 @@ import "./CandidatesNavbar.css";
 import KeyboardArrowDownIcon from "@mui/icons-material/KeyboardArrowDown";
 import logoUrl from "../../assets/logo.svg";
 import API_BASE_URL from "../../config";
+import ThemeToggle from "../Common/ThemeToggle";
 
 const CandidatesNavbar = () => {
   const [searchValue, setSearchValue] = useState("");
@@ -116,6 +117,7 @@ const CandidatesNavbar = () => {
           )}
         </div>
         <div className="hr-navbar-nav">
+          <ThemeToggle />
           <NavLink to="/candidate/profile" className="hr-nav-link">
             <AccountCircleIcon style={{ color: "#4a5568" }} />
             <span>Profile</span>

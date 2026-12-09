@@ -19,7 +19,7 @@
 }
 
 .admin-dashboard-header-modern {
-  background-color: #ffffff;
+  background-color: var(--white-color);
   border-radius: 1rem;
   padding: 1.5rem;
   box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
@@ -33,7 +33,7 @@
 .admin-dashboard-title-modern {
   font-size: 1.875rem;
   font-weight: 700;
-  color: #0f172a;
+  color: var(--dark-text);
   letter-spacing: -0.025em;
   margin: 0;
 }
@@ -49,7 +49,7 @@
 }
 
 .create-section {
-  background: white;
+  background: var(--white-color);
   padding: 1.5rem;
   border-radius: 16px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
@@ -57,7 +57,7 @@
 }
 
 .users-list-section {
-  background: white;
+  background: var(--white-color);
   padding: 2rem;
   border-radius: 16px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
@@ -74,7 +74,7 @@
   width: 100%;
   max-width: 400px;
   margin-bottom: 1.5rem;
-  border: 1px solid #e2e8f0;
+  border: var(--border-color);
   border-radius: 8px;
   font-size: 0.95rem;
   outline: none;
@@ -97,8 +97,8 @@
 }
 
 .user-table th {
-  background: #f8fafc;
-  color: #64748b;
+  background: var(--bg-main);
+  color: var(--light-text);
   font-weight: 600;
   text-transform: uppercase;
   font-size: 0.8rem;
@@ -120,15 +120,15 @@
 }
 
 .user-table tbody tr:hover {
-  background-color: #f8fafc;
+  background-color: var(--bg-main);
 }
 
 .role-select {
   padding: 0.5rem;
   border-radius: 6px;
-  border: 1px solid #e2e8f0;
+  border: var(--border-color);
   outline: none;
-  background-color: white;
+  background-color: var(--white-color);
   color: var(--dark-text);
   font-size: 0.9rem;
   cursor: pointer;
@@ -188,8 +188,8 @@
 }
 
 .pagination-controls button {
-  background: white;
-  border: 1px solid #e2e8f0;
+  background: var(--white-color);
+  border: var(--border-color);
   padding: 0.5rem 1rem;
   border-radius: 6px;
   cursor: pointer;
@@ -226,7 +226,7 @@
 }
 
 .modal-content {
-  background: white;
+  background: var(--white-color);
   padding: 2rem;
   border-radius: 10px;
   position: relative;
@@ -244,5 +244,5 @@
   font-size: 24px;
   font-weight: bold;
   cursor: pointer;
-  color: #333;
+  color: var(--dark-text);
 }

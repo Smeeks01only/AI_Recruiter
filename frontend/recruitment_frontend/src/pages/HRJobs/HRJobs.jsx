@@ -292,7 +292,7 @@ const HRJobs = () => {
         console.error(`Error uploading ${file.name}:`, err);
         failCount++;
         const errMsg = err.response?.data?.error || err.response?.data?.detail || err.message || "Unknown error";
-        errorDetails.push(`• ${file.name}: ${errMsg}`);
+        errorDetails.push(`â€¢ ${file.name}: ${errMsg}`);
       }
     }
 
@@ -304,7 +304,7 @@ const HRJobs = () => {
       setResumeFiles([]);
       setCurrentJob(null);
     } else {
-      const summary = `Finished processing.\n✅ ${successCount} succeeded\n❌ ${failCount} failed\n\nErrors:\n${errorDetails.join('\n')}`;
+      const summary = `Finished processing.\nâœ… ${successCount} succeeded\nâŒ ${failCount} failed\n\nErrors:\n${errorDetails.join('\n')}`;
       setUploadMessage(summary);
     }
   };
@@ -520,7 +520,7 @@ const HRJobs = () => {
                       className="creator-avatar"
                     />
                   ) : (
-                    <div className="creator-avatar-placeholder" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '36px', height: '36px', borderRadius: '50%', backgroundColor: '#f1f5f9', color: '#64748b' }}>
+                    <div className="creator-avatar-placeholder" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: '36px', height: '36px', borderRadius: '50%', backgroundColor: '#f1f5f9', color: 'var(--light-text)' }}>
                       <PersonOutlineIcon style={{ fontSize: '1.2rem' }} />
                     </div>
                   )}

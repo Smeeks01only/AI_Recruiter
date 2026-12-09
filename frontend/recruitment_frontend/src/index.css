@@ -1,69 +1,65 @@
-/* ==========================================================================
-   AI RECRUIT DESIGN SYSTEM - GLOBAL TOKENS
-   ========================================================================== */
-:root {
-  /* --- 1. PRIMARY COLORS (Brand Identity) --- */
-  --primary-color: #4a6bff;        /* Core brand blue (Buttons, Links, Active states) */
-  --primary-hover: #3b5bdb;        /* Slightly darker for hover interactions */
-  --primary-light: #eef1ff;        /* Very light blue for backgrounds/icons */
-  --primary-dark: #2d45ad;         /* Deep blue for borders or emphasis */
-
-  /* --- 2. SECONDARY & ACCENT COLORS --- */
-  --secondary-color: #0f172a;      /* Dark slate/navy for high contrast elements */
-  --accent-color: #10b981;         /* Emerald green for emphasis/accents */
-  
-  /* --- 3. STATUS / FEEDBACK COLORS --- */
-  --success-color: #10b981;        /* Green - success, accepted, shortlisted */
-  --success-bg: #d1fae5;           /* Light green background */
-  --danger-color: #ef4444;         /* Red - delete, rejected, errors */
-  --danger-bg: #fee2e2;            /* Light red background */
-  --warning-color: #f59e0b;        /* Orange - pending, warnings, alerts */
-  --warning-bg: #fef3c7;           /* Light orange background */
-  --info-color: #3b82f6;           /* Blue - general info */
-  --info-bg: #eff6ff;              /* Light blue info background */
-
-  /* --- 4. NEUTRAL COLORS (Text, Borders, Backgrounds) --- */
-  --dark-text: #1e293b;            /* Main headings, primary strong text */
-  --medium-text: #475569;          /* Paragraphs, secondary descriptive text */
-  --light-text: #64748b;           /* Meta text, placeholders, muted/subtle text */
-  --border-color: #e2e8f0;         /* Default border color for cards and inputs */
-  --border-focus: #cbd5e1;         /* Darker border for focus and hover states */
-
-  /* --- 5. BACKGROUND COLORS --- */
-  --bg-main: #f8fafc;              /* Main application body background (off-white) */
-  --white-color: #ffffff;          /* Card, modal, and container backgrounds */
-  
-  /* --- 6. SHADOWS & EFFECTS --- */
-  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
-  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-  --shadow-hover: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
-  --transition-fast: 0.15s ease-in-out;
-  --transition-normal: 0.25s ease-in-out;
-}
-
+@import "./theme.css";
 
 /* ==========================================================================
    GLOBAL RESET & BASE STYLES
    ========================================================================== */
 * {
-  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    sans-serif;
   font-optical-sizing: auto;
   font-style: normal;
   box-sizing: border-box;
 }
 
-body, html, #root {
+body,
+html,
+#root {
   margin: 0;
   padding: 0;
   width: 100%;
   height: 100%;
   background-color: var(--bg-main);
   color: var(--dark-text);
+  color-scheme: light;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
+html.dark,
+html.dark body,
+html.dark #root {
+  background:
+    radial-gradient(
+      circle at 85% -10%,
+      rgba(54, 91, 160, 0.18),
+      transparent 34rem
+    ),
+    var(--bg-main);
+  color-scheme: dark;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+input,
+select,
+textarea {
+  background-color: var(--surface-raised);
+  color: var(--dark-text);
+  border-color: var(--border-color);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--light-text);
+}
 
 /* ==========================================================================
    GLOBAL UTILITIES / COMPONENTS
@@ -79,7 +75,9 @@ body, html, #root {
   font-weight: 500;
   font-size: 0.9rem;
   cursor: pointer;
-  transition: color 0.2s, transform 0.2s;
+  transition:
+    color 0.2s,
+    transform 0.2s;
   padding: 0;
 }
 

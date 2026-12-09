@@ -64,7 +64,7 @@
 .profile-page-title {
   font-size: 1.875rem;
   font-weight: 800;
-  color: #0f172a;
+  color: var(--dark-text);
   letter-spacing: -0.025em;
   margin: 0;
 }
@@ -82,11 +82,11 @@
 }
 
 .profile-card-modern {
-  background-color: #ffffff;
+  background-color: var(--white-color);
   border-radius: 1rem;
   padding: 1.5rem;
   box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
-  border: 1px solid #e2e8f0;
+  border: var(--border-color);
   transition: all 0.3s;
 }
 
@@ -144,7 +144,7 @@
 .profile-name-modern {
   font-size: 1.5rem;
   font-weight: 700;
-  color: #0f172a;
+  color: var(--dark-text);
   margin: 0 0 0.75rem 0;
   display: flex;
   align-items: center;
@@ -179,7 +179,7 @@
   display: flex;
   align-items: center;
   gap: 0.375rem;
-  color: #64748b;
+  color: var(--light-text);
 }
 
 .meta-icon {
@@ -200,7 +200,7 @@
 .card-title-modern {
   font-size: 1.125rem;
   font-weight: 600;
-  color: #0f172a;
+  color: var(--dark-text);
   margin: 0;
 }
 
@@ -227,7 +227,7 @@
 }
 
 .info-value-modern {
-  color: #0f172a;
+  color: var(--dark-text);
   font-weight: 500;
   margin: 0;
 }
@@ -250,9 +250,9 @@
   padding: 0.375rem 0.75rem;
   font-size: 0.75rem;
   font-weight: 500;
-  color: #475569;
-  background-color: #ffffff;
-  border: 1px solid #e2e8f0;
+  color: var(--medium-text);
+  background-color: var(--white-color);
+  border: var(--border-color);
   border-radius: 0.375rem;
   cursor: pointer;
   transition: all 0.2s;
@@ -260,8 +260,8 @@
 }
 
 .edit-btn-modern:hover {
-  background-color: #f8fafc;
-  color: #0f172a;
+  background-color: var(--bg-main);
+  color: var(--dark-text);
 }
 
 .card-divider-modern {
@@ -277,7 +277,7 @@
 }
 
 .bio-text-modern {
-  color: #475569;
+  color: var(--medium-text);
   line-height: 1.625;
   font-size: 0.875rem;
   margin: 0;
@@ -301,7 +301,7 @@
   border-radius: 0.5rem;
   padding: 0.75rem;
   font-size: 0.875rem;
-  color: #0f172a;
+  color: var(--dark-text);
   outline: none;
   transition: border-color 0.2s, box-shadow 0.2s;
   margin-bottom: 1rem;
@@ -346,7 +346,7 @@
   padding: 0.5rem 1rem;
   font-size: 0.875rem;
   font-weight: 500;
-  color: #475569;
+  color: var(--medium-text);
   background-color: #f1f5f9;
   border: none;
   border-radius: 0.5rem;

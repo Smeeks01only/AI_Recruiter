@@ -119,7 +119,7 @@ const CandidateJobs = () => {
       });
       setMessage({
         type: "success",
-        text: "🎉 Application submitted successfully!",
+        text: "ðŸŽ‰ Application submitted successfully!",
       });
       // Optionally, refetch applications after submitting a new one
       // fetchApplications();
@@ -130,7 +130,7 @@ const CandidateJobs = () => {
       console.error("Apply error:", err);
       setMessage({
         type: "error",
-        text: err.response?.data?.detail || "❌ Failed to submit application.",
+        text: err.response?.data?.detail || "âŒ Failed to submit application.",
       });
     } finally {
       setIsSubmitting(false);

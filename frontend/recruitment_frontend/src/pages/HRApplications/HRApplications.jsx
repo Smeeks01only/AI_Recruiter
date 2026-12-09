@@ -298,7 +298,7 @@ const HRApplications = () => {
                     <h3>{jobTitle}</h3>
                     <span className="app-count-pill">{apps.length} applications</span>
                   </div>
-                  <p className="job-meta">Posted recently • Remote</p>
+                  <p className="job-meta">Posted recently | Remote</p>
                 </div>
               </div>
               <div className="job-group-actions">
@@ -485,7 +485,7 @@ const HRApplications = () => {
 
               {/* AI Evaluation */}
               <hr style={{ margin: "1.5rem 0", borderTop: "1px dashed #cbd5e1" }} />
-              <h3 style={{ fontSize: '1.1rem', marginBottom: '1rem', color: '#1e293b' }}>AI Evaluation & Fit</h3>
+              <h3 style={{ fontSize: '1.1rem', marginBottom: '1rem', color: 'var(--dark-text)' }}>AI Evaluation & Fit</h3>
               
               <div style={{ display: 'grid', gridTemplateColumns: '1fr', gap: '1rem', marginBottom: '1rem' }}>
                 <div className="form-group-premium">
@@ -509,7 +509,7 @@ const HRApplications = () => {
 
               {/* Parsed Resume Details */}
               <hr style={{ margin: "1.5rem 0", borderTop: "1px dashed #cbd5e1" }} />
-              <h3 style={{ fontSize: '1.1rem', marginBottom: '1rem', color: '#1e293b' }}>Parsed Resume Data</h3>
+              <h3 style={{ fontSize: '1.1rem', marginBottom: '1rem', color: 'var(--dark-text)' }}>Parsed Resume Data</h3>
 
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
                 <div className="form-group-premium">
@@ -566,7 +566,7 @@ const HRApplications = () => {
 
             <div className="modal-actions-premium" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
               <div className="status-update-wrapper">
-                <label style={{ fontSize: '0.85rem', fontWeight: 600, color: '#475569', marginRight: '0.8rem' }}>Update Status:</label>
+                <label style={{ fontSize: '0.85rem', fontWeight: 600, color: 'var(--medium-text)', marginRight: '0.8rem' }}>Update Status:</label>
                 <select
                   value={newStatus}
                   onChange={(e) => setNewStatus(e.target.value)}

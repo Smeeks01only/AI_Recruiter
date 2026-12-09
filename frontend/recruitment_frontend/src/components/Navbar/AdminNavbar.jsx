@@ -6,6 +6,7 @@ import DashboardIcon from "@mui/icons-material/Dashboard";
 import logoUrl from "../../assets/logo.svg";
 import { Link, NavLink } from "react-router-dom";
 import LogoutButton from "../Logout/LogoutButton";
+import ThemeToggle from "../Common/ThemeToggle";
 import "./AdminNavbar.css";
 
 const AdminNavbar = () => {
@@ -27,6 +28,7 @@ const AdminNavbar = () => {
           {/* optional/fake for now */}
         </div>
         <div className="admin-navbar-nav">
+          <ThemeToggle />
           <NavLink to="/admin/profile" className="admin-nav-link">
             <AccountCircleIcon style={{ color: "#4a5568" }} />
             <span>Profile</span>

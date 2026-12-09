@@ -39,7 +39,7 @@ const SystemStats = () => {
         console.log("Jobs:", jobsRes.data);
         console.log("Applications:", appsRes.data);
 
-        // ✅ Define these variables
+        // âœ… Define these variables
         const users = usersRes.data;
         const jobs = jobsRes.data;
         const applications = appsRes.data;

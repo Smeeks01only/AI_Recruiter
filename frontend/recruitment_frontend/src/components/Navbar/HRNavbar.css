@@ -1,5 +1,5 @@
 .header {
-  background-color: rgba(255, 255, 255, 0.85);
+  background-color: var(--surface-raised);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   padding: 1rem 2.5rem;
@@ -9,6 +9,11 @@
   position: sticky;
   top: 0;
   z-index: 100;
+  border-bottom: 1px solid var(--border-color);
+}
+
+html.dark .header {
+  background-color: var(--bg-main);
 }
 
 .logo {
@@ -18,6 +23,12 @@
   display: flex;
   align-items: center;
   gap: 0.5rem;
+}
+
+.logo-mark {
+  width: 1.75rem;
+  height: 1.75rem;
+  margin-right: 0.5rem;
 }
 
 .logo-accent {
@@ -33,16 +44,18 @@
 .search-container {
   display: flex;
   align-items: center;
-  background-color: #f5f7ff;
+  background-color: var(--surface-muted);
   border-radius: 8px;
   padding: 0.5rem 1rem;
   width: 320px;
   transition: all 0.3s ease;
+  border: 1px solid transparent;
 }
 
 .search-container:focus-within {
-  background-color: #eef1ff;
-  box-shadow: 0 0 0 2px rgba(74, 107, 255, 0.2);
+  background-color: var(--primary-light);
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(126, 162, 255, 0.14);
 }
 
 .search-icon {
@@ -59,13 +72,21 @@
   color: var(--dark-text);
 }
 
+.hr-nav-link .MuiSvgIcon-root {
+  color: var(--light-text) !important;
+}
+
+.hr-nav-link:hover .MuiSvgIcon-root {
+  color: var(--primary-color) !important;
+}
+
 .notification-container {
   position: relative;
 }
 
 .notification-icon {
   font-size: 1.5rem;
-  color: #a0aec0;
+  color: var(--light-text);
   cursor: pointer;
   transition: color 0.2s ease;
 }
@@ -138,4 +159,44 @@
 
 .logout-wrapper button:hover {
   background-color: rgba(255, 99, 132, 0.15);
+}
+
+@media (max-width: 900px) {
+  .header {
+    padding: 0.85rem 1.25rem;
+  }
+
+  .search-container {
+    width: min(32vw, 260px);
+  }
+
+  .hr-navbar-nav {
+    gap: 0.75rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .header-controls {
+    gap: 0.5rem;
+  }
+
+  .search-container {
+    width: 2.5rem;
+    padding: 0.5rem;
+  }
+
+  .search-input,
+  .hr-nav-link span,
+  .hr-nav-link .MuiSvgIcon-root:last-child {
+    display: none;
+  }
+
+  .logout-wrapper button {
+    padding: 0.5rem;
+    font-size: 0;
+  }
+
+  .logout-wrapper button svg {
+    margin: 0;
+  }
 }

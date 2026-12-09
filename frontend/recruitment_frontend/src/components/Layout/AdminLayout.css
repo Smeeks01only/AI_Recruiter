@@ -13,8 +13,8 @@
 
 .admin-sidebar-modern {
   width: 16rem;
-  background-color: #f8fafc;
-  border-right: 1px solid #e2e8f0;
+  background-color: var(--bg-main);
+  border-right: 1px solid var(--border-color);
   display: flex;
   flex-direction: column;
   padding: 1.5rem 1rem;
@@ -42,7 +42,7 @@
   padding: 0.75rem 1rem;
   border-radius: 0.75rem;
   font-weight: 500;
-  color: #64748b;
+  color: var(--light-text);
   text-decoration: none;
   transition: all 0.2s;
 }
@@ -53,27 +53,31 @@
 }
 
 .sidebar-link-modern:hover {
-  background-color: #f1f5f9;
-  color: #0f172a;
+  background-color: var(--surface-muted);
+  color: var(--dark-text);
 }
 .sidebar-link-modern:hover svg {
-  color: #334155;
+  color: inherit;
 }
 
 .sidebar-link-modern.active {
-  background-color: #4f46e5;
-  color: #ffffff;
-  box-shadow: 0 4px 6px -1px rgba(59, 130, 246, 0.2), 0 2px 4px -1px rgba(59, 130, 246, 0.1);
+  background-color: var(--primary-color);
+  color: var(--text-on-primary);
+  box-shadow: 0 8px 18px rgba(74, 107, 255, 0.2);
 }
 .sidebar-link-modern.active svg {
-  color: #ffffff;
+  color: inherit;
 }
 
 .admin-main-content-modern {
   flex: 1;
   overflow-y: auto;
   padding: 1.5rem;
-  background-color: #f8fafc;
+  background-color: var(--bg-main);
+}
+
+html.dark .admin-sidebar-modern {
+  background-color: var(--surface-raised);
 }
 
 @media (min-width: 1024px) {

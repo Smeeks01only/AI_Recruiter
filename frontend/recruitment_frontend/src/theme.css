@@ -1,0 +1,92 @@
+/* ==========================================================================
+   AI RECRUIT DESIGN SYSTEM - GLOBAL TOKENS
+   ========================================================================== */
+:root {
+  /* --- 1. PRIMARY COLORS (Brand Identity) --- */
+  --primary-color: #4a6bff; /* Core brand blue (Buttons, Links, Active states) */
+  --primary-hover: #3b5bdb; /* Slightly darker for hover interactions */
+  --primary-light: #eef1ff; /* Very light blue for backgrounds/icons */
+  --primary-dark: #2d45ad; /* Deep blue for borders or emphasis */
+
+  /* --- 2. SECONDARY & ACCENT COLORS --- */
+  --secondary-color: #0f172a; /* Dark slate/navy for high contrast elements */
+  --accent-color: #10b981; /* Emerald green for emphasis/accents */
+
+  /* --- 3. STATUS / FEEDBACK COLORS --- */
+  --success-color: #10b981; /* Green - success, accepted, shortlisted */
+  --success-bg: #d1fae5; /* Light green background */
+  --danger-color: #ef4444; /* Red - delete, rejected, errors */
+  --danger-bg: #fee2e2; /* Light red background */
+  --warning-color: #f59e0b; /* Orange - pending, warnings, alerts */
+  --warning-bg: #fef3c7; /* Light orange background */
+  --info-color: #3b82f6; /* Blue - general info */
+  --info-bg: #eff6ff; /* Light blue info background */
+
+  /* --- 4. NEUTRAL COLORS (Text, Borders, Backgrounds) --- */
+  --dark-text: #1e293b; /* Main headings, primary strong text */
+  --medium-text: #475569; /* Paragraphs, secondary descriptive text */
+  --light-text: #64748b; /* Meta text, placeholders, muted/subtle text */
+  --border-color: #e2e8f0; /* Default border color for cards and inputs */
+  --border-focus: #cbd5e1; /* Darker border for focus and hover states */
+
+  /* --- 5. BACKGROUND COLORS --- */
+  --bg-main: #f8fafc; /* Main application body background (off-white) */
+  --white-color: #ffffff; /* Card, modal, and container backgrounds */
+  --light-bg: var(--bg-main);
+  --surface-raised: var(--white-color);
+  --surface-muted: #f1f5f9;
+  --text-on-primary: #ffffff;
+  --hover-color: var(--primary-hover);
+  --border-radius: 12px;
+  --card-shadow: var(--shadow-md);
+  --card-shadow-hover: var(--shadow-hover);
+  --transition: var(--transition-normal);
+
+  /* --- 6. SHADOWS & EFFECTS --- */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md:
+    0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg:
+    0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-hover:
+    0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  --transition-fast: 0.15s ease-in-out;
+  --transition-normal: 0.25s ease-in-out;
+}
+
+/* --- DARK MODE TOKENS --- */
+html.dark {
+  color-scheme: dark;
+  --primary-color: #7ea2ff;
+  --primary-hover: #9ab6ff;
+  --primary-light: #1b2a46;
+  --primary-dark: #4c6fd1;
+
+  --secondary-color: #f8fafc;
+
+  --dark-text: #f4f7fb;
+  --medium-text: #b8c4d6;
+  --light-text: #8290a5;
+
+  --border-color: #2b3a50;
+  --border-focus: #40536f;
+
+  --bg-main: #0b1220;
+  --white-color: #141e2f;
+  --light-bg: var(--bg-main);
+  --surface-raised: #182438;
+  --surface-muted: #1d2a3e;
+  --text-on-primary: #07111f;
+  --hover-color: var(--primary-hover);
+
+  --success-bg: #123d38;
+  --danger-bg: #4b2029;
+  --warning-bg: #4a3517;
+  --info-bg: #1b3559;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.22);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.22);
+  --shadow-lg: 0 18px 45px rgba(0, 0, 0, 0.3);
+  --card-shadow: var(--shadow-md);
+  --card-shadow-hover: var(--shadow-lg);
+}

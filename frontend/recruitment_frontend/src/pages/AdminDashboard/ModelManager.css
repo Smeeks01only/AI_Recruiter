@@ -13,11 +13,11 @@
 }
 
 .ai-engine-card {
-  background-color: #ffffff;
+  background-color: var(--white-color);
   border-radius: 1rem;
   padding: 2rem;
   box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
-  border: 1px solid #e2e8f0;
+  border: var(--border-color);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -69,7 +69,7 @@
 .ai-engine-card-title {
   font-size: 1.25rem;
   font-weight: 700;
-  color: #0f172a;
+  color: var(--dark-text);
   margin: 0 0 1.5rem 0;
 }
 
@@ -89,13 +89,13 @@
 }
 
 .detail-label {
-  color: #64748b;
+  color: var(--light-text);
   font-weight: 500;
   font-size: 0.875rem;
 }
 
 .detail-value {
-  color: #0f172a;
+  color: var(--dark-text);
   font-weight: 600;
   font-size: 0.875rem;
 }
@@ -110,7 +110,7 @@
   background: none;
   border: none;
   cursor: pointer;
-  color: #64748b;
+  color: var(--light-text);
   display: flex;
   align-items: center;
   padding: 0;
@@ -122,7 +122,7 @@
 
 /* Specific to Bias Audit desc */
 .ai-engine-desc {
-  color: #64748b;
+  color: var(--light-text);
   font-size: 0.875rem;
   text-align: center;
   margin: 0 0 2rem 0;
@@ -152,12 +152,12 @@
 .btn-outline {
   border: 1px solid #cbd5e1;
   color: #334155;
-  background-color: #ffffff;
+  background-color: var(--white-color);
   box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
 }
 .btn-outline:hover:not(:disabled) {
-  background-color: #f8fafc;
-  color: #0f172a;
+  background-color: var(--bg-main);
+  color: var(--dark-text);
 }
 
 .btn-primary {
@@ -204,7 +204,7 @@
   color: #10b981;
 }
 .ai-audit-results p {
-  color: #475569;
+  color: var(--medium-text);
   font-size: 0.875rem;
   line-height: 1.5;
   margin: 0;

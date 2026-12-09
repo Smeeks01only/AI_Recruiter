@@ -100,32 +100,32 @@ const AdminUsers = () => {
 
         <div className="users-list-section">
           <div className="system-stats" style={{ display: 'flex', gap: '1rem', marginBottom: '1.5rem', flexWrap: 'wrap' }}>
-            <div className="stat-card" style={{ background: '#f8fafc', padding: '1rem', borderRadius: '8px', flex: '1', display: 'flex', alignItems: 'center', gap: '1rem', border: '1px solid #e2e8f0' }}>
+            <div className="stat-card" style={{ background: 'var(--bg-main)', padding: '1rem', borderRadius: '8px', flex: '1', display: 'flex', alignItems: 'center', gap: '1rem', border: '1px solid #e2e8f0' }}>
               <GroupIcon style={{ color: '#4a6bff' }} />
               <div>
-                <div style={{ fontSize: '0.8rem', color: '#64748b', fontWeight: '600', textTransform: 'uppercase' }}>Total Users</div>
-                <div style={{ fontSize: '1.2rem', fontWeight: 'bold', color: '#1e293b' }}>{users.length}</div>
+                <div style={{ fontSize: '0.8rem', color: 'var(--light-text)', fontWeight: '600', textTransform: 'uppercase' }}>Total Users</div>
+                <div style={{ fontSize: '1.2rem', fontWeight: 'bold', color: 'var(--dark-text)' }}>{users.length}</div>
               </div>
             </div>
-            <div className="stat-card" style={{ background: '#f8fafc', padding: '1rem', borderRadius: '8px', flex: '1', display: 'flex', alignItems: 'center', gap: '1rem', border: '1px solid #e2e8f0' }}>
+            <div className="stat-card" style={{ background: 'var(--bg-main)', padding: '1rem', borderRadius: '8px', flex: '1', display: 'flex', alignItems: 'center', gap: '1rem', border: '1px solid #e2e8f0' }}>
               <SecurityIcon style={{ color: '#8b5cf6' }} />
               <div>
-                <div style={{ fontSize: '0.8rem', color: '#64748b', fontWeight: '600', textTransform: 'uppercase' }}>Admins</div>
-                <div style={{ fontSize: '1.2rem', fontWeight: 'bold', color: '#1e293b' }}>{users.filter((u) => u.role === "admin").length}</div>
+                <div style={{ fontSize: '0.8rem', color: 'var(--light-text)', fontWeight: '600', textTransform: 'uppercase' }}>Admins</div>
+                <div style={{ fontSize: '1.2rem', fontWeight: 'bold', color: 'var(--dark-text)' }}>{users.filter((u) => u.role === "admin").length}</div>
               </div>
             </div>
-            <div className="stat-card" style={{ background: '#f8fafc', padding: '1rem', borderRadius: '8px', flex: '1', display: 'flex', alignItems: 'center', gap: '1rem', border: '1px solid #e2e8f0' }}>
+            <div className="stat-card" style={{ background: 'var(--bg-main)', padding: '1rem', borderRadius: '8px', flex: '1', display: 'flex', alignItems: 'center', gap: '1rem', border: '1px solid #e2e8f0' }}>
               <SupervisorAccountIcon style={{ color: '#10b981' }} />
               <div>
-                <div style={{ fontSize: '0.8rem', color: '#64748b', fontWeight: '600', textTransform: 'uppercase' }}>HRs</div>
-                <div style={{ fontSize: '1.2rem', fontWeight: 'bold', color: '#1e293b' }}>{users.filter((u) => u.role === "hr").length}</div>
+                <div style={{ fontSize: '0.8rem', color: 'var(--light-text)', fontWeight: '600', textTransform: 'uppercase' }}>HRs</div>
+                <div style={{ fontSize: '1.2rem', fontWeight: 'bold', color: 'var(--dark-text)' }}>{users.filter((u) => u.role === "hr").length}</div>
               </div>
             </div>
-            <div className="stat-card" style={{ background: '#f8fafc', padding: '1rem', borderRadius: '8px', flex: '1', display: 'flex', alignItems: 'center', gap: '1rem', border: '1px solid #e2e8f0' }}>
+            <div className="stat-card" style={{ background: 'var(--bg-main)', padding: '1rem', borderRadius: '8px', flex: '1', display: 'flex', alignItems: 'center', gap: '1rem', border: '1px solid #e2e8f0' }}>
               <PersonSearchIcon style={{ color: '#f59e0b' }} />
               <div>
-                <div style={{ fontSize: '0.8rem', color: '#64748b', fontWeight: '600', textTransform: 'uppercase' }}>Candidates</div>
-                <div style={{ fontSize: '1.2rem', fontWeight: 'bold', color: '#1e293b' }}>{users.filter((u) => u.role === "candidate").length}</div>
+                <div style={{ fontSize: '0.8rem', color: 'var(--light-text)', fontWeight: '600', textTransform: 'uppercase' }}>Candidates</div>
+                <div style={{ fontSize: '1.2rem', fontWeight: 'bold', color: 'var(--dark-text)' }}>{users.filter((u) => u.role === "candidate").length}</div>
               </div>
             </div>
           </div>
@@ -213,7 +213,7 @@ const AdminUsers = () => {
                 className="close-modal"
                 onClick={() => setShowCreateForm(false)}
               >
-                ×
+                Ã—
               </button>
               <CreateUserForm
                 onSuccess={() => {

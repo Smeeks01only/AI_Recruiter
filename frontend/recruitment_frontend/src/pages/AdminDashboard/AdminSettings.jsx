@@ -109,7 +109,7 @@ const AdminSettings = () => {
             <div className="w-full" style={{ width: '100%' }}>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', marginBottom: '1.5rem' }}>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0.375rem' }}>
-                  <label style={{ fontSize: '0.875rem', fontWeight: '500', color: '#0f172a' }}>Platform Name</label>
+                  <label style={{ fontSize: '0.875rem', fontWeight: '500', color: 'var(--dark-text)' }}>Platform Name</label>
                   <input 
                     type="text" 
                     name="platform_name"
@@ -119,7 +119,7 @@ const AdminSettings = () => {
                   />
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0.375rem' }}>
-                  <label style={{ fontSize: '0.875rem', fontWeight: '500', color: '#0f172a' }}>Default Language</label>
+                  <label style={{ fontSize: '0.875rem', fontWeight: '500', color: 'var(--dark-text)' }}>Default Language</label>
                   <select 
                     name="default_language"
                     value={settings.default_language || ""} 
@@ -132,7 +132,7 @@ const AdminSettings = () => {
                   </select>
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0.375rem' }}>
-                  <label style={{ fontSize: '0.875rem', fontWeight: '500', color: '#0f172a' }}>Timezone</label>
+                  <label style={{ fontSize: '0.875rem', fontWeight: '500', color: 'var(--dark-text)' }}>Timezone</label>
                   <select 
                     name="timezone"
                     value={settings.timezone || ""} 
@@ -177,7 +177,7 @@ const AdminSettings = () => {
             <div className="w-full" style={{ width: '100%' }}>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', marginBottom: '1.5rem' }}>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0.375rem' }}>
-                  <label style={{ fontSize: '0.875rem', fontWeight: '500', color: '#0f172a' }}>SMTP Server</label>
+                  <label style={{ fontSize: '0.875rem', fontWeight: '500', color: 'var(--dark-text)' }}>SMTP Server</label>
                   <input 
                     type="text" 
                     name="smtp_server"
@@ -188,7 +188,7 @@ const AdminSettings = () => {
                 </div>
                 <div style={{ display: 'flex', gap: '1rem' }}>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '0.375rem', flex: 1 }}>
-                    <label style={{ fontSize: '0.875rem', fontWeight: '500', color: '#0f172a' }}>SMTP Port</label>
+                    <label style={{ fontSize: '0.875rem', fontWeight: '500', color: 'var(--dark-text)' }}>SMTP Port</label>
                     <input 
                       type="number" 
                       name="smtp_port"
@@ -198,7 +198,7 @@ const AdminSettings = () => {
                     />
                   </div>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '0.375rem', flex: 1 }}>
-                    <label style={{ fontSize: '0.875rem', fontWeight: '500', color: '#0f172a' }}>Encryption</label>
+                    <label style={{ fontSize: '0.875rem', fontWeight: '500', color: 'var(--dark-text)' }}>Encryption</label>
                     <select 
                       name="smtp_encryption"
                       value={settings.smtp_encryption || ""} 
@@ -211,7 +211,7 @@ const AdminSettings = () => {
                   </div>
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0.375rem' }}>
-                  <label style={{ fontSize: '0.875rem', fontWeight: '500', color: '#0f172a' }}>From Email Address</label>
+                  <label style={{ fontSize: '0.875rem', fontWeight: '500', color: 'var(--dark-text)' }}>From Email Address</label>
                   <input 
                     type="email" 
                     name="from_email_address"

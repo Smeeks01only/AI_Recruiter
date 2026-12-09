@@ -180,7 +180,7 @@ const HROverview = () => {
                 <div key={job.id} className="recent-job-row">
                   <div className="recent-job-details">
                     <h4>{job.title}</h4>
-                    <span>{job.company} • {job.location}</span>
+                    <span>{job.company} â€¢ {job.location}</span>
                   </div>
                   <div className={`status-badge ${job.is_active ? 'active' : 'closed'}`}>
                     {job.is_active ? 'Open' : 'Closed'}

@@ -163,7 +163,7 @@
 .job-meta {
   margin: 0;
   font-size: 0.85rem;
-  color: var(--light-text);
+  color: var(--medium-text);
 }
 
 /* Job Actions */
@@ -177,14 +177,14 @@
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  background-color: #f8faff;
+  background-color: var(--surface-muted);
   border: 1px solid var(--border-color);
   padding: 0.5rem 1rem;
   border-radius: 8px;
 }
 
 .search-bar svg {
-  color: #a0aec0;
+  color: var(--light-text);
   font-size: 1.1rem;
 }
 
@@ -195,6 +195,10 @@
   font-size: 0.85rem;
   width: 200px;
   color: var(--dark-text);
+}
+
+.search-bar input::placeholder {
+  color: var(--light-text);
 }
 
 .filter-dropdown {
@@ -208,6 +212,7 @@
   color: var(--medium-text);
   font-weight: 500;
   cursor: pointer;
+  background-color: var(--surface-muted);
 }
 
 .filter-dropdown svg {
@@ -228,7 +233,7 @@
 }
 
 .view-toggle:hover {
-  background-color: #f1f5f9;
+  background-color: var(--surface-muted);
 }
 
 /* Candidate Grid */
@@ -385,7 +390,7 @@
 
 .skill-tag {
   background-color: #f1f5f9;
-  color: #475569;
+  color: var(--medium-text);
   font-size: 0.75rem;
   padding: 0.2rem 0.5rem;
   border-radius: 6px;
@@ -395,6 +400,17 @@
 .skill-tag.extra {
   background-color: var(--white-color);
   border: 1px solid var(--border-color);
+}
+
+html.dark .skill-tag {
+  background-color: var(--surface-muted);
+  color: var(--dark-text);
+  border: 1px solid var(--border-color);
+}
+
+html.dark .skill-tag.extra {
+  background-color: transparent;
+  color: var(--dark-text);
 }
 
 /* Card Footer */
@@ -432,7 +448,7 @@
 }
 
 .view-details-btn {
-  background-color: #0f172a;
+  background-color: var(--dark-text);
   color: var(--white-color);
   border: none;
   padding: 0.5rem 0.8rem;
@@ -447,7 +463,7 @@
 }
 
 .view-details-btn:hover {
-  background-color: #1e293b;
+  background-color: var(--dark-text);
 }
 
 .no-apps-message {
@@ -474,7 +490,7 @@
 }
 
 .modal-content {
-  background: #ffffff;
+  background: var(--white-color);
   padding: 2rem;
   border-radius: 12px;
   max-width: 600px;
@@ -484,7 +500,7 @@
   overflow-y: auto; /*enable vertical scrolling inside the modal */
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  color: #333;
+  color: var(--dark-text);
   animation: slideUpFadeIn 0.3s ease forwards;
 }
 
@@ -662,7 +678,7 @@
   padding: 0.75rem 1rem 0.75rem 2.5rem;
   font-size: 0.95rem;
   color: var(--dark-text);
-  background-color: #f8fafc;
+  background-color: var(--bg-main);
   line-height: 1.6;
   white-space: pre-wrap;
   min-height: 120px;
@@ -720,7 +736,7 @@
 
 .btn-modal-cancel {
   background-color: #f1f5f9;
-  color: #475569;
+  color: var(--medium-text);
   border: none;
   padding: 0.65rem 1.25rem;
   border-radius: 8px;
@@ -756,7 +772,7 @@
   top: 100%;
   right: 0;
   margin-top: 0.5rem;
-  background-color: white;
+  background-color: var(--white-color);
   border: 1px solid var(--border-color);
   border-radius: 8px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
@@ -791,7 +807,7 @@
   background-color: #fee2e2;
 }
 
-.applications-filter-bar { display: flex; align-items: center; gap: 1rem; margin-bottom: 2rem; background: white; padding: 1.5rem; border-radius: 12px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03); } .applications-filter-bar label { font-weight: 600; color: var(--dark-text); } .job-filter-select { padding: 0.75rem 1rem; border: 1px solid var(--border-color); border-radius: 8px; font-size: 1rem; color: var(--dark-text); background-color: #f8fafc; flex-grow: 1; max-width: 500px; outline: none; cursor: pointer; transition: border-color 0.2s; } .job-filter-select:focus { border-color: var(--primary-color); }
+.applications-filter-bar { display: flex; align-items: center; gap: 1rem; margin-bottom: 2rem; background: var(--white-color); padding: 1.5rem; border-radius: 12px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03); } .applications-filter-bar label { font-weight: 600; color: var(--dark-text); } .job-filter-select { padding: 0.75rem 1rem; border: 1px solid var(--border-color); border-radius: 8px; font-size: 1rem; color: var(--dark-text); background-color: var(--bg-main); flex-grow: 1; max-width: 500px; outline: none; cursor: pointer; transition: border-color 0.2s; } .job-filter-select:focus { border-color: var(--primary-color); }
 
 .filter-card.custom-dropdown-container {
   position: relative;
@@ -866,7 +882,7 @@
 }
 
 .custom-dropdown-item:hover {
-  background-color: #f8fafc;
+  background-color: var(--bg-main);
   color: var(--primary-color);
   padding-left: 1.5rem;
 }
@@ -886,7 +902,7 @@
   color: var(--dark-text);
   font-weight: 600;
   cursor: pointer;
-  background-color: #f8faff;
+  background-color: var(--surface-muted);
   padding: 0.5rem 1rem;
   border-radius: 8px;
   border: 1px solid var(--border-color);
@@ -894,7 +910,7 @@
 }
 
 .select-all-label:hover {
-  background-color: #eef1ff;
+  background-color: var(--primary-light);
   border-color: var(--primary-color);
 }
 
@@ -910,6 +926,32 @@
   border-color: var(--primary-color);
   box-shadow: 0 4px 15px rgba(74, 107, 255, 0.15);
   background-color: #fcfdff;
+}
+
+html.dark .job-meta {
+  color: var(--medium-text);
+}
+
+html.dark .search-bar,
+html.dark .filter-dropdown,
+html.dark .select-all-label {
+  color: var(--dark-text);
+  background-color: var(--surface-muted);
+}
+
+html.dark .search-bar input,
+html.dark .filter-dropdown {
+  color: var(--dark-text);
+}
+
+html.dark .search-bar input::placeholder {
+  color: var(--light-text);
+  opacity: 1;
+}
+
+html.dark .filter-dropdown option {
+  background-color: var(--surface-raised);
+  color: var(--dark-text);
 }
 
 /* Floating Action Bar */
